@@ -46,6 +46,33 @@ Inside the container, you start in:
 - Optional modules may require additional system packages depending on what you plan to enable.
 - Python bindings for ns-3.47 rely on `cppyy`, as documented in the ns-3 Linux installation guide.
 
+```
+ Modules configured to be built:
+ antenna                   aodv                      applications              
+ aqm-eval-suite            bridge                    buildings                 
+ config-store              core                      csma                      
+ csma-layout               dsdv                      dsr                       
+ energy                    fd-net-device             flow-monitor              
+ internet                  internet-apps             lorawan                   
+ lr-wpan                   lte                       mesh                      
+ mobility                  netanim                   netsimulyzer              
+ network                   nix-vector-routing        nr                        
+ olsr                      point-to-point            point-to-point-layout     
+ propagation               sip                       sixlowpan                 
+ spectrum                  stats                     tap-bridge                
+ topology-read             traffic-control           uan                       
+ virtual-net-device        visualizer                vr-app                    
+ wban                      wifi                      wimax                     
+ zigbee                    first-order-buildings-aware-path-loss
+ 
+ 
+ Modules that cannot be built:
+ ai                        brite                     click                     
+ defiance                  mpi                       openflow                  
+ oran                      quantum                   test                      
+ uart-net-device           zero-trust-iot
+```
+
 
 ## License
 
